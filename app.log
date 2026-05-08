@@ -1,0 +1,11 @@
+2026-05-08 13:02:46,749 [INFO] backend.app.main: register username=alice
+2026-05-08 13:55:42,642 [INFO] backend.app.main: register username=manu
+2026-05-08 13:55:42,947 [INFO] backend.app.main: protected accessed by username=manu
+2026-05-08 13:56:07,018 [INFO] backend.app.main: login username=manu
+2026-05-08 13:56:07,284 [INFO] backend.app.main: protected accessed by username=manu
+2026-05-08 13:57:37,074 [INFO] backend.app.main: protected accessed by username=manu
+2026-05-08 14:07:06,463 [INFO] backend.app.main: protected accessed by username=manu
+2026-05-08 15:40:39,772 [INFO] backend.app.main: login username=manue
+2026-05-08 15:40:47,159 [INFO] backend.app.main: login username=manu
+2026-05-08 15:40:47,836 [INFO] backend.app.main: protected accessed by username=manu
+2026-05-08 15:43:54,579 [INFO] backend.app.main: protected accessed by username=manu
